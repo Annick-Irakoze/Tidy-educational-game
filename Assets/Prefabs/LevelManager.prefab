@@ -1,0 +1,112 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4952291897615127810
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6730918082206971957}
+  - component: {fileID: 7063040794662548073}
+  m_Layer: 0
+  m_Name: LevelManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6730918082206971957
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4952291897615127810}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.43962, y: -0.61681, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7063040794662548073
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4952291897615127810}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ed70732a8ca81f489d677c7d74fb1f9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LevelManager
+  currentLevel: 0
+  currentRoom: 0
+  isPreviewMode: 0
+  previewPart: 1
+  carriedTime: -1
+  levels:
+  - scenes:
+    - Tutorial
+    itemCounts: 04000000
+    timeLimit: 0
+    part: 0
+    levelName: Tutorial
+  - scenes:
+    - Level1
+    itemCounts: 03000000
+    timeLimit: 60
+    part: 1
+    levelName: Level 1
+  - scenes:
+    - Level2
+    itemCounts: 02000000
+    timeLimit: 120
+    part: 1
+    levelName: Level 2
+  - scenes:
+    - Level3
+    itemCounts: 03000000
+    timeLimit: 60
+    part: 1
+    levelName: Level 3
+  - scenes:
+    - Level4_Room1
+    - Level4_Room2
+    itemCounts: 0300000002000000
+    timeLimit: 120
+    part: 2
+    levelName: Level 4
+  - scenes:
+    - Level5_Room1
+    - Level5_Room2
+    itemCounts: 0300000002000000
+    timeLimit: 60
+    part: 2
+    levelName: Level 5
+  - scenes:
+    - Level6_Room1
+    - Level6_Room2
+    - Level6_Room3
+    itemCounts: 030000000200000003000000
+    timeLimit: 120
+    part: 3
+    levelName: Level 6
+  - scenes:
+    - Level7_Room1
+    - Level7_Room2
+    - Level7_Room3
+    itemCounts: 030000000200000003000000
+    timeLimit: 60
+    part: 3
+    levelName: Level 7
+  - scenes:
+    - Level8
+    itemCounts: 
+    timeLimit: 0
+    part: 3
+    levelName: Level 8

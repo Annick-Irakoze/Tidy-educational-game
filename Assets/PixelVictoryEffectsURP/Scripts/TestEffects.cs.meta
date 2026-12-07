@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: db3f25e1b4bef8e4aa0840383e9da6dd
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 269638
+  packageName: Pixel Victory VFX Effects URP
+  packageVersion: 1.0
+  assetPath: Assets/PixelVictoryEffectsURP/Scripts/TestEffects.cs
+  uploadId: 624737

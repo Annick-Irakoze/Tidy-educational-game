@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 6778348de6b99ef4cbcdc0cbb21b6d76
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 254665
+  packageName: Isometric Hotel Map
+  packageVersion: 1.0
+  assetPath: Assets/HotelMap_asset/DemoScene/HotelMap.unity
+  uploadId: 585200
